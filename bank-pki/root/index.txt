@@ -1,0 +1,1 @@
+V	360219045709Z		1000	unknown	/CN=MyBank Public Intermediate CA/O=MyBank/C=CN

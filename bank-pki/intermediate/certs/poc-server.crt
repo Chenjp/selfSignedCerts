@@ -1,0 +1,104 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4097 (0x1001)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=MyBank Public Intermediate CA, O=MyBank, C=CN
+        Validity
+            Not Before: Feb 21 07:13:16 2026 GMT
+            Not After : Feb 20 07:13:16 2031 GMT
+        Subject: CN=poc-server.mybank.com, O=MyBank, C=CN
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:b9:c2:cc:d4:4e:3d:1c:c3:cd:1d:f8:71:2f:b6:
+                    eb:72:50:c0:80:50:f3:54:81:48:76:78:c5:b8:b8:
+                    0a:3e:57:a2:46:c8:e4:19:8e:94:74:32:29:d4:40:
+                    27:96:c9:21:f4:5f:ff:fa:41:b1:a9:27:5c:42:51:
+                    04:31:02:02:68:cb:47:db:88:51:47:36:92:4a:f7:
+                    71:06:6d:6e:7d:68:2a:ce:a5:78:d9:a9:b0:14:89:
+                    4e:7a:6e:d3:32:36:67:c9:86:2e:cf:46:05:b9:09:
+                    26:dc:d7:cb:76:f1:cf:83:dd:da:35:92:12:60:ac:
+                    32:a6:27:5b:c4:8c:14:f9:4d:df:03:25:c0:be:04:
+                    5e:24:54:e3:da:4d:bc:18:14:a4:42:43:e9:50:00:
+                    06:5c:ff:20:a0:2a:11:99:4c:43:8e:55:ba:2d:09:
+                    6a:32:9b:3f:c2:95:01:dd:e1:56:04:88:5a:c7:01:
+                    5c:af:a4:e9:68:d0:16:2c:52:d6:3e:7f:b9:37:f9:
+                    90:19:ad:e3:b4:70:56:d9:31:2d:66:05:1f:3c:a4:
+                    a1:21:a5:e7:5a:b0:6b:cb:f4:d9:1a:de:3c:92:bb:
+                    98:a9:3c:3f:9a:0e:b6:da:32:93:b2:0a:ee:19:4f:
+                    ff:fa:88:54:88:f5:4d:69:81:ca:2c:5c:3f:b6:46:
+                    d8:99
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Key Usage: 
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Subject Key Identifier: 
+                E7:BB:96:42:C6:AE:75:07:A0:FD:38:16:19:EC:B8:AA:C2:18:FE:F1
+            X509v3 Authority Key Identifier: 
+                5A:E8:DB:80:C6:D7:E0:B4:E4:DA:1B:42:2A:83:07:A9:61:97:B9:83
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.bank-interca.com
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        4c:79:6a:5a:df:ad:48:99:3c:80:fd:b7:ba:e5:c4:36:db:bc:
+        5f:2f:bb:e7:f4:ee:87:a4:2f:62:8e:1e:4c:16:40:6a:76:c6:
+        9a:8e:1a:02:80:dc:ea:5a:3d:85:d2:0e:7c:b0:d3:40:8a:ee:
+        30:26:c1:3b:5d:75:f5:27:1a:73:9e:d7:c0:a8:67:be:e3:5e:
+        3f:75:2a:c6:a0:6f:66:fa:b5:a4:18:ef:cb:45:60:56:1e:e1:
+        8f:8e:33:32:9e:25:77:81:99:e0:8d:91:8a:d6:f7:27:82:c3:
+        1e:fa:cf:a0:6b:61:87:ea:b8:eb:d7:03:e1:af:96:92:e4:0a:
+        4e:0c:6e:09:60:23:b5:90:00:a9:1d:36:b0:cb:9e:11:6c:11:
+        06:d5:b7:26:68:41:01:e2:e5:25:13:8f:f6:78:6a:a3:03:bc:
+        14:36:24:f6:94:83:a6:dd:0e:ef:cc:3e:c3:05:c4:7c:03:49:
+        cb:09:d6:a7:ea:fd:d7:af:00:ed:97:40:9e:49:ff:e5:a1:23:
+        c6:5c:2e:80:c7:48:e7:66:0e:eb:07:ec:f6:f9:6f:81:26:38:
+        83:56:97:45:72:fa:37:fa:77:5c:d5:fa:04:3a:f6:aa:6e:98:
+        d3:ab:b5:50:22:14:73:f6:4f:3e:0a:a3:a8:5b:45:46:41:63:
+        bb:c4:5a:2b:0d:21:bd:c7:bc:b0:75:99:00:a5:fb:8d:0b:c5:
+        36:83:45:95:77:30:4d:fe:48:08:9d:9f:5a:ef:98:50:13:2e:
+        7f:1c:81:d2:31:99:4c:27:b1:d3:c8:68:5c:49:a2:60:ad:e2:
+        32:ad:25:15:80:cf:1c:a1:9b:1f:bb:89:63:9f:87:4c:e3:75:
+        9a:e3:55:4e:2e:6b:e9:a5:dc:81:2f:75:d0:88:bb:bd:02:cf:
+        d5:c6:74:0b:0e:66:5c:83:f6:44:cc:6a:70:d3:f3:01:62:3b:
+        e1:19:23:f7:08:d0:6d:85:2e:08:c3:c0:b0:84:88:ba:3a:52:
+        52:27:7c:74:a8:4a:e6:fb:b5:0c:8c:22:c5:cc:c4:f9:49:b0:
+        fc:b7:b4:67:4a:de:92:85:b1:35:b7:e7:f0:37:29:21:11:89:
+        b0:64:e6:2d:13:34:cc:cf:b7:88:be:47:b5:87:64:5e:36:1b:
+        b6:3e:45:80:0f:c8:e7:e7:0e:ba:75:c5:56:78:2e:e3:e8:09:
+        63:76:8b:bd:b5:f6:e9:3c:93:e9:f4:fe:cf:ea:5e:b6:3c:01:
+        f9:d1:3e:57:ca:20:f1:01:46:76:6c:d3:f6:8c:85:b5:f0:1c:
+        b2:ed:fe:83:cd:b0:0d:06:50:6e:d5:d8:ec:f5:ef:a7:95:48:
+        db:ac:15:40:9f:2b:6a:c1
+-----BEGIN CERTIFICATE-----
+MIIEqzCCApOgAwIBAgICEAEwDQYJKoZIhvcNAQELBQAwRjEmMCQGA1UEAwwdTXlC
+YW5rIFB1YmxpYyBJbnRlcm1lZGlhdGUgQ0ExDzANBgNVBAoMBk15QmFuazELMAkG
+A1UEBhMCQ04wHhcNMjYwMjIxMDcxMzE2WhcNMzEwMjIwMDcxMzE2WjA+MR4wHAYD
+VQQDDBVwb2Mtc2VydmVyLm15YmFuay5jb20xDzANBgNVBAoMBk15QmFuazELMAkG
+A1UEBhMCQ04wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC5wszUTj0c
+w80d+HEvtutyUMCAUPNUgUh2eMW4uAo+V6JGyOQZjpR0MinUQCeWySH0X//6QbGp
+J1xCUQQxAgJoy0fbiFFHNpJK93EGbW59aCrOpXjZqbAUiU56btMyNmfJhi7PRgW5
+CSbc18t28c+D3do1khJgrDKmJ1vEjBT5Td8DJcC+BF4kVOPaTbwYFKRCQ+lQAAZc
+/yCgKhGZTEOOVbotCWoymz/ClQHd4VYEiFrHAVyvpOlo0BYsUtY+f7k3+ZAZreO0
+cFbZMS1mBR88pKEhpedasGvL9Nka3jySu5ipPD+aDrbaMpOyCu4ZT//6iFSI9U1p
+gcosXD+2RtiZAgMBAAGjgaowgacwCQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwEwYD
+VR0lBAwwCgYIKwYBBQUHAwEwHQYDVR0OBBYEFOe7lkLGrnUHoP04FhnsuKrCGP7x
+MB8GA1UdIwQYMBaAFFro24DG1+C05NobQiqDB6lhl7mDMDgGCCsGAQUFBwEBBCww
+KjAoBggrBgEFBQcwAYYcaHR0cDovL29jc3AuYmFuay1pbnRlcmNhLmNvbTANBgkq
+hkiG9w0BAQsFAAOCAgEATHlqWt+tSJk8gP23uuXENtu8Xy+75/Tuh6QvYo4eTBZA
+anbGmo4aAoDc6lo9hdIOfLDTQIruMCbBO1119Scac57XwKhnvuNeP3UqxqBvZvq1
+pBjvy0VgVh7hj44zMp4ld4GZ4I2Ritb3J4LDHvrPoGthh+q469cD4a+WkuQKTgxu
+CWAjtZAAqR02sMueEWwRBtW3JmhBAeLlJROP9nhqowO8FDYk9pSDpt0O78w+wwXE
+fANJywnWp+r9168A7ZdAnkn/5aEjxlwugMdI52YO6wfs9vlvgSY4g1aXRXL6N/p3
+XNX6BDr2qm6Y06u1UCIUc/ZPPgqjqFtFRkFju8RaKw0hvce8sHWZAKX7jQvFNoNF
+lXcwTf5ICJ2fWu+YUBMufxyB0jGZTCex08hoXEmiYK3iMq0lFYDPHKGbH7uJY5+H
+TON1muNVTi5r6aXcgS910Ii7vQLP1cZ0Cw5mXIP2RMxqcNPzAWI74Rkj9wjQbYUu
+CMPAsISIujpSUid8dKhK5vu1DIwixczE+Umw/Le0Z0rekoWxNbfn8DcpIRGJsGTm
+LRM0zM+3iL5HtYdkXjYbtj5FgA/I5+cOunXFVngu4+gJY3aLvbX26TyT6fT+z+pe
+tjwB+dE+V8og8QFGdmzT9oyFtfAcsu3+g82wDQZQbtXY7PXvp5VI26wVQJ8rasE=
+-----END CERTIFICATE-----

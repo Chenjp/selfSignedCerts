@@ -1,0 +1,27 @@
+[ ca ]
+default_ca = bank_root_ca
+
+[ bank_root_ca ]
+dir               = ./bank-pki/root
+database          = $dir/index.txt
+new_certs_dir     = $dir/newcerts
+certificate       = $dir/certs/root-ca.crt
+serial            = $dir/serial
+private_key       = $dir/private/root-ca.key
+default_md        = sha256
+default_days      = 3650
+policy            = bank_root_policy
+x509_extensions   = bank_root_ext
+unique_subject    = no
+
+[ bank_root_policy ]
+commonName        = supplied
+organizationName  = supplied
+countryName       = optional
+
+[ bank_root_ext ]
+basicConstraints = critical,CA:TRUE,pathlen:1
+keyUsage = critical,keyCertSign,cRLSign
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always
+

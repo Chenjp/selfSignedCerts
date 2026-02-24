@@ -1,0 +1,44 @@
+[ ca ]
+default_ca = bank_inter_ca
+
+[ bank_inter_ca ]
+dir               = ./bank-pki/intermediate
+database          = $dir/index.txt
+new_certs_dir     = $dir/newcerts
+certificate       = $dir/certs/inter-ca.crt
+serial            = $dir/serial
+private_key       = $dir/private/inter-ca.key
+default_md        = sha256
+default_days      = 1825
+policy            = bank_inter_policy
+x509_extensions   = bank_inter_ext
+unique_subject    = no
+copy_extensions   = copy
+
+[ bank_inter_policy ]
+commonName        = supplied
+organizationName  = supplied
+countryName       = optional
+
+[ bank_inter_ext ]
+basicConstraints = critical,CA:TRUE,pathlen:0
+keyUsage = critical,keyCertSign,cRLSign
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer
+authorityInfoAccess = OCSP;URI:http://ocsp.bank-inter.com
+
+[ bank_server_ext ]
+basicConstraints = CA:FALSE
+keyUsage = digitalSignature,keyEncipherment
+extendedKeyUsage = serverAuth
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer
+authorityInfoAccess = OCSP;URI:http://ocsp.bank-interca.com
+
+[ bank_ocsp_ext ]
+basicConstraints = CA:FALSE
+keyUsage = critical, digitalSignature
+extendedKeyUsage = OCSPSigning
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer
+
